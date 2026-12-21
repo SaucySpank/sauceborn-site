@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SauceBorn — Patient Zero: Outbreak Defense</title>
+<meta name="description" content="SauceBorn is an indie studio making Patient Zero: Outbreak Defense, an educational tower defense game inside the human body, built in Unreal Engine 5.">
+<meta property="og:title" content="Patient Zero: Outbreak Defense — SauceBorn">
+<meta property="og:description" content="Thousands of germs flood your organs. Fight back with real medications, immune cells and a first-person Immune Hero.">
+<meta property="og:image" content="https://sauceborngames.com/img/hero.jpg">
+<style>
+  :root { --bg:#0b0f14; --panel:#121922; --line:#1f2b38; --text:#e6edf3; --dim:#9aa7b4; --cyan:#3fd0e0; --orange:#ff8a3d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--cyan); }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+  .logo { font-weight:800; font-size:22px; letter-spacing:.5px; }
+  .logo span { color:var(--orange); }
+  nav a { color:var(--dim); text-decoration:none; margin-left:22px; font-size:15px; }
+  nav a:hover { color:var(--text); }
+  .hero { position:relative; border-radius:14px; overflow:hidden; border:1px solid var(--line); }
+  .hero img { display:block; width:100%; height:auto; }
+  .hero .over { position:absolute; inset:auto 0 0 0; padding:40px 32px 28px; background:linear-gradient(transparent, rgba(5,8,12,.92)); }
+  h1 { margin:0; font-size:clamp(28px,4.5vw,48px); line-height:1.1; }
+  .tag { color:var(--cyan); font-weight:600; margin-top:8px; }
+  section { padding:56px 0 8px; }
+  h2 { font-size:28px; margin:0 0 16px; }
+  .lead { color:var(--dim); max-width:760px; }
+  .feats { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:24px; }
+  .feat { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 20px; }
+  .feat b { display:block; margin-bottom:4px; color:var(--text); }
+  .feat p { margin:0; color:var(--dim); font-size:15px; }
+  .video { position:relative; padding-top:56.25%; border-radius:12px; overflow:hidden; border:1px solid var(--line); }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  figure img { display:block; width:100%; height:auto; }
+  figcaption { padding:10px 14px; color:var(--dim); font-size:14px; }
+  .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+  .btn { display:inline-block; padding:10px 18px; border-radius:8px; border:1px solid var(--cyan); text-decoration:none; font-weight:600; }
+  .btn.solid { background:var(--cyan); color:#05141a; }
+  footer { color:var(--dim); font-size:14px; padding:48px 0 32px; border-top:1px solid var(--line); margin-top:56px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Sauce<span>Born</span></div>
+    <nav><a href="#game">The game</a><a href="#video">Video</a><a href="#screens">Screenshots</a><a href="#follow">Follow</a></nav>
+  </header>
+
+  <div class="hero">
+    <img src="img/hero.jpg" alt="First-person Immune Hero on a tissue wall above a swarm of thousands of germs">
+    <div class="over">
+      <h1>Patient Zero: Outbreak Defense</h1>
+      <div class="tag">A tower defense game inside the human body · in development · Unreal Engine 5</div>
+    </div>
+  </div>
+
+  <section id="game">
+    <h2>The outbreak is bigger than you</h2>
+    <p class="lead">Thousands of germs pour out of breaches in the tissue and flow like water toward an organ. Hold the line with real medications as towers, call in immune strikes, and drop into first person as the Immune Hero on the walls above the swarm. Every germ you destroy drops atoms, and atoms upgrade medicines built from their real molecular structures. Lose, grow stronger, come back.</p>
+    <div class="feats">
+      <div class="feat"><b>A living swarm</b><p>10,000+ germs simulated with Mass Entity. They squeeze through gaps, fill every lane and never pass through walls.</p></div>
+      <div class="feat"><b>Medicine that makes sense</b><p>A drug only hurts the germs it really treats. Antibiotics do nothing to a virus.</p></div>
+      <div class="feat"><b>Upgrades that are real molecules</b><p>Each atom of a drug's structure is a node you buy in the Pharmacopeia web.</p></div>
+      <div class="feat"><b>Commander and hero</b><p>Plan from above, then switch to first person in the same battle.</p></div>
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>Watch the walk-through</h2>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WkzWRaQ_1ok" title="Patient Zero: Outbreak Defense walk-through" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+  </section>
+
+  <section id="screens">
+    <h2>Screenshots</h2>
+    <div class="gallery">
+      <figure><img src="img/F1.jpg" alt="Germ swarm and a tower beam" loading="lazy"><figcaption>A staph swarm squeezes through a gap while an Infusion tower fires.</figcaption></figure>
+      <figure><img src="img/F4.jpg" alt="Tower aim cone on the floor" loading="lazy"><figcaption>Build phase: towers sit on the walls, their range painted on the floor.</figcaption></figure>
+      <figure><img src="img/F3.jpg" alt="Hologram body map" loading="lazy"><figcaption>The Research HQ: every organ on Patient Zero is a level.</figcaption></figure>
+      <figure><img src="img/F9b.jpg" alt="Reagent Stores with periodic table wall" loading="lazy"><figcaption>Reagent Stores: atoms you earn flow into their silos.</figcaption></figure>
+      <figure><img src="img/Pharmacopia2.jpg" alt="Molecule upgrade node tooltip" loading="lazy"><figcaption>The Pharmacopeia web: each atom of a real drug is an upgrade.</figcaption></figure>
+      <figure><img src="img/ATP.jpg" alt="Kinesin carrying ATP along a path" loading="lazy"><figcaption>Bought paths come alive: a kinesin carries ATP along the line.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="follow">
+    <h2>Follow the development</h2>
+    <p class="lead">SauceBorn is one developer learning game development from scratch and building toward a Steam release. Follow along for devlogs, swarm tech and playtests.</p>
+    <div class="links">
+      <a class="btn solid" href="https://www.tiktok.com/@sauceborngames">TikTok</a>
+      <a class="btn" href="https://www.youtube.com/channel/UCnjBcHNuQy8wC9NrFOzWRhQ">YouTube</a>
+    </div>
+  </section>
+
+  <footer>© 2026 SauceBorn · Patient Zero: Outbreak Defense is in development. Screenshots are from a work-in-progress build.</footer>
+</div>
+</body>
+</html>
