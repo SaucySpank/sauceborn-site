@@ -33,6 +33,9 @@
   .feat p { margin:0; color:var(--dim); font-size:15px; }
   .video { position:relative; padding-top:56.25%; border-radius:12px; overflow:hidden; border:1px solid var(--line); }
   .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .shorts { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,300px)); gap:16px; }
+  .short { position:relative; aspect-ratio:9/16; border-radius:12px; overflow:hidden; border:1px solid var(--line); }
+  .short iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
   figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
   figure img { display:block; width:100%; height:auto; }
@@ -50,7 +53,7 @@
 <div class="wrap">
   <header>
     <div class="logo">Sauce<span>Born</span></div>
-    <nav><a href="#game">The game</a><a href="#video">Video</a><a href="#screens">Screenshots</a><a href="#follow">Follow</a><a href="#feedback">Feedback</a></nav>
+    <nav><a href="#game">The game</a><a href="#video">Video</a><a href="#devlogs">Devlogs</a><a href="#screens">Screenshots</a><a href="#follow">Follow</a><a href="#feedback">Feedback</a></nav>
   </header>
 
   <div class="hero">
@@ -77,9 +80,21 @@
     <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WkzWRaQ_1ok" title="Patient Zero: Outbreak Defense walk-through" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
   </section>
 
+  <section id="devlogs">
+    <h2>Latest devlogs</h2>
+    <p class="lead">Short weekly updates from the build. Newest first.</p>
+    <div class="shorts">
+      <div class="short"><iframe src="https://www.youtube-nocookie.com/embed/ifIAGqZ5r98" title="Devlog #2: Meet the Germs" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <div class="short"><iframe src="https://www.youtube-nocookie.com/embed/SvY6dCEetM0" title="Devlog #1" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    </div>
+  </section>
+
   <section id="screens">
     <h2>Screenshots</h2>
     <div class="gallery">
+      <figure><img src="img/Carpet.jpg" alt="A carpet of thousands of germs flowing around an island" loading="lazy"><figcaption>Thousands of germs (staph, E. coli, flu, plague, malaria) flood around an island like water.</figcaption></figure>
+      <figure><img src="img/Swarm.jpg" alt="Germs squeezing through a narrow gap" loading="lazy"><figcaption>The swarm squeezes through a narrow gap and spills into the next chamber.</figcaption></figure>
+      <figure><img src="img/Ecoli.jpg" alt="E. coli streaming around a wall" loading="lazy"><figcaption>Fast E. coli race ahead of the pack and hug the walls.</figcaption></figure>
       <figure><img src="img/F1.jpg" alt="Germ swarm and a tower beam" loading="lazy"><figcaption>A staph swarm squeezes through a gap while an Infusion tower fires.</figcaption></figure>
       <figure><img src="img/F4.jpg" alt="Tower aim cone on the floor" loading="lazy"><figcaption>Build phase: towers sit on the walls, their range painted on the floor.</figcaption></figure>
       <figure><img src="img/F3.jpg" alt="Hologram body map" loading="lazy"><figcaption>The Research HQ: every organ on Patient Zero is a level.</figcaption></figure>
